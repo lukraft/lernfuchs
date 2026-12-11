@@ -11,6 +11,13 @@ Eine kleine Lern-App für wissenschaftliche Paper: Paper ablegen, Lernfragen bek
 - Mit KI wird der Paper-Text an die Claude API von Anthropic gesendet, mit deinem eigenen Schlüssel. Nutze das nur für Texte, die du so verarbeiten darfst.
 - Der Schlüssel bleibt in deinem Browser und ist nicht Teil von Backups.
 
+## Neu in dieser Version
+- Paper im Browser lesen: PDF hochladen, links lesen, rechts den Lesepfad, Markierungen und Notizen. Layout umschaltbar (Nur Lesen, Lesepfad, Beides).
+- Bibliothek mit Projekten, Sortierung, Springen zwischen Papern und besserer Erkennung von Titel, Autor:innen und Jahr (Prüfdialog "Das habe ich erkannt").
+- Netz mit Karte, Notizen (Konzepte mit [[Links]]) und Entdecken (früher Radar).
+- Export nach Zotero (RIS, BibTeX, CSL JSON) und Obsidian (Ordner, ZIP). Exportiert werden nur deine eigenen Notizen, nie KI-Inhalte.
+- Schutz vor Überschreiben, wenn die App in zwei Tabs offen ist.
+
 ## Erste Schritte
 1. Paper anlegen: PDF hochladen, Zotero-Export (BibTeX, CSL JSON, RIS) importieren, DOI eingeben oder von Hand anlegen.
 2. Fragen erstellen. "Ohne KI": Fundstellen zu Fragestellung, Stichprobe, Methode, Auswertung, Ergebnis, Schlussfolgerung und Limitationen, dazu Lückentexte und Abkürzungen. Du bewertest dich selbst. "Mit KI": Fragen mit wörtlichem Beleg, Gegenprüfung und Bewertung deiner Antworten (Schlüssel nötig).
